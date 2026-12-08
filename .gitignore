@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+data/
+output/
+*.pt
+linkedin_post.txt

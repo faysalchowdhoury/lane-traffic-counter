@@ -1,0 +1,14 @@
+{
+  "credit": "Video: G. Edward Johnson, CC BY 4.0, Wikimedia Commons (resized, annotations added)",
+  "reference_frame": 405,
+  "pcu": { "car": 1.0, "motorcycle": 0.5, "bus": 2.0, "truck": 2.0, "bicycle": 0.0, "person": 0.0 },
+  "lanes": [
+    { "name": "Lane 1", "a": [0.2200, 0.694], "b": [0.3177, 0.694] },
+    { "name": "Lane 2", "a": [0.3177, 0.694], "b": [0.3958, 0.694] },
+    { "name": "Lane 3", "a": [0.3958, 0.694], "b": [0.4870, 0.694] },
+    { "name": "Lane 4", "a": [0.4870, 0.694], "b": [0.5755, 0.694] },
+    { "name": "Lane 5", "a": [0.5755, 0.694], "b": [0.6536, 0.694] },
+    { "name": "Lane 6", "a": [0.6536, 0.694], "b": [0.7400, 0.694] },
+    { "name": "Opposite", "a": [0.7210, 0.641], "b": [0.8280, 0.546] }
+  ]
+}
